@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ProspectMap — Find Local Clients in Minutes</title>
+  <meta name="description" content="ProspectMap is a free local prospecting tool that helps you find and contact potential clients near you. No API key required."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="landing.css"/>
+</head>
+<body class="landing-page">
+
+<!-- ══════════════════════════════════
+     NAVBAR
+══════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">◈</div>
+      <span class="nav-logo-text"><span>Prospect</span><strong>Map</strong></span>
+    </a>
+
+    <button class="hamburger" id="hamburgerBtn">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features" class="nav-link">Features</a></li>
+      <li><a href="#how" class="nav-link">How it works</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="map.html" class="nav-cta-btn">Launch tool →</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-grid"></div>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      100% free · No API key required
+    </div>
+
+    <h1 class="hero-title">
+      Find your<br/>
+      <span class="hero-title-accent">best local clients</span><br/>
+      in minutes
+    </h1>
+
+    <p class="hero-sub">
+      ProspectMap scans local businesses within a 25 km radius,
+      identifies those who need your services, and connects you
+      directly with them — completely free.
+    </p>
+
+    <div class="hero-actions">
+      <a href="map.html" class="btn-primary">
+        <i class="fas fa-bolt"></i> Start prospecting
+      </a>
+      <a href="#how" class="btn-ghost">See how it works</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="h-stat"><strong>25 km</strong><span>search radius</span></div>
+      <div class="h-stat-div"></div>
+      <div class="h-stat"><strong>35+</strong><span>business sectors</span></div>
+      <div class="h-stat-div"></div>
+      <div class="h-stat"><strong>20</strong><span>countries covered</span></div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="mockup-card mc-1">
+      <div class="mc-dot hot"></div>
+      <div class="mc-lines">
+        <div class="mc-line w80"></div>
+        <div class="mc-line w50"></div>
+      </div>
+      <div class="mc-badge"><i class="fas fa-fire"></i> Hot lead</div>
+    </div>
+    <div class="mockup-card mc-2">
+      <div class="mc-dot warm"></div>
+      <div class="mc-lines">
+        <div class="mc-line w60"></div>
+        <div class="mc-line w40"></div>
+      </div>
+      <div class="mc-badge"><i class="fas fa-chart-simple"></i> Warm lead</div>
+    </div>
+    <div class="mockup-map">
+      <div class="mm-pin p1"><i class="fas fa-map-marker-alt"></i></div>
+      <div class="mm-pin p2"><i class="fas fa-map-marker-alt"></i></div>
+      <div class="mm-pin p3"><i class="fas fa-map-marker-alt"></i></div>
+      <div class="mm-circle"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FEATURES
+══════════════════════════════════ -->
+<section class="section features-section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Features</div>
+      <h2 class="section-title">Everything you need<br/>to prospect efficiently</h2>
+      <p class="section-sub">A tool designed for freelancers, agencies, and sales professionals who want to save time.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="fc-icon"><i class="fas fa-bullseye"></i></div>
+        <h3>Precise targeting by profile</h3>
+        <p>Define what you offer (web design, SEO, social media, accounting...) and the tool automatically identifies businesses that need you most.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon"><i class="fas fa-satellite-dish"></i></div>
+        <h3>25 km radius</h3>
+        <p>Geo-localized search around your chosen city to cover your entire business area.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon"><i class="fas fa-chart-simple"></i></div>
+        <h3>Smart scoring</h3>
+        <p>Each prospect receives an automatic score based on their online presence, ratings, and reviews.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon"><i class="fas fa-phone-alt"></i></div>
+        <h3>One-click contact</h3>
+        <p>Call, send a WhatsApp message, or visit their website directly from the prospect card.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon"><i class="fas fa-globe"></i></div>
+        <h3>20 countries available</h3>
+        <p>From Morocco to France, Belgium to UAE — prospect wherever you want.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon"><i class="fas fa-gem"></i></div>
+        <h3>100% free</h3>
+        <p>No signup, no API key, no credit card required. Open source and free to use.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     HOW IT WORKS
+══════════════════════════════════ -->
+<section class="section how-section" id="how">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">How it works</div>
+      <h2 class="section-title">3 steps to find<br/>your next clients</h2>
+    </div>
+
+    <div class="steps-row">
+      <div class="step-item">
+        <div class="step-num">01</div>
+        <div class="step-icon"><i class="fas fa-user-tie"></i></div>
+        <h3>Set your profile</h3>
+        <p>Tell us what you offer (website creation, SEO, social media, accounting…) and your location.</p>
+      </div>
+      <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+      <div class="step-item">
+        <div class="step-num">02</div>
+        <div class="step-icon"><i class="fas fa-search"></i></div>
+        <h3>Tool analyzes</h3>
+        <p>ProspectMap scans businesses within a 25 km radius and evaluates their potential with our scoring algorithm.</p>
+      </div>
+      <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+      <div class="step-item">
+        <div class="step-num">03</div>
+        <div class="step-icon"><i class="fas fa-handshake"></i></div>
+        <h3>Contact & convert</h3>
+        <p>Call, send a WhatsApp message, or email with a pre-written personalized message.</p>
+      </div>
+    </div>
+
+    <div class="how-cta">
+      <a href="map.html" class="btn-primary">Try it now — it's free</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     ABOUT + TESTIMONIAL
+══════════════════════════════════ -->
+<section class="section about-section" id="about">
+  <div class="container about-inner">
+    <div class="about-visual">
+      <div class="about-card">
+        <div class="about-avatar"><i class="fas fa-rocket"></i></div>
+        <div class="about-card-text">
+          <strong>ProspectMap</strong>
+          <span>Local prospecting tool</span>
+        </div>
+      </div>
+      <div class="about-stat-block">
+        <div class="asb-item"><span class="asb-num">0€</span><span class="asb-label">Total cost</span></div>
+        <div class="asb-item"><span class="asb-num">∞</span><span class="asb-label">Unlimited searches</span></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-text">"I found 15 potential clients in my city within minutes. The WhatsApp integration is a game-changer!"</div>
+        <div class="testimonial-author">— Sarah, Freelance Web Designer</div>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-tag">About</div>
+      <h2 class="section-title" style="text-align:left">Built for<br/>local entrepreneurs</h2>
+      <p>ProspectMap was born from a simple observation: finding potential clients who need your services takes too much time. Between Google searches, directories, and social networks, salespeople and freelancers waste hours every week.</p>
+      <p style="margin-top:14px">Our tool aggregates OpenStreetMap data to give you, in seconds, a qualified list of local prospects with their contact details and a digital maturity score.</p>
+      <a href="map.html" class="btn-primary" style="margin-top:24px;display:inline-flex"><i class="fas fa-arrow-right"></i> Try the tool</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     POWERED BY
+══════════════════════════════════ -->
+<section class="powered-section">
+  <div class="container">
+    <div class="powered-grid">
+      <div class="powered-item">
+        <div class="powered-icon"><i class="fas fa-map"></i></div>
+        <div class="powered-text">
+          <strong>OpenStreetMap</strong>
+          <span>Real geospatial data</span>
+        </div>
+      </div>
+      <div class="powered-item">
+        <div class="powered-icon"><i class="fas fa-brain"></i></div>
+        <div class="powered-text">
+          <strong>Cloudflare AI</strong>
+          <span>Smart phone number extraction</span>
+        </div>
+      </div>
+      <div class="powered-item">
+        <div class="powered-icon"><i class="fab fa-whatsapp"></i></div>
+        <div class="powered-text">
+          <strong>WhatsApp API</strong>
+          <span>Direct messaging</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     CTA SECTION
+══════════════════════════════════ -->
+<section class="cta-section-large" id="cta">
+  <div class="container">
+    <div class="cta-large-inner">
+      <div class="cta-large-glow"></div>
+      <div class="cta-large-content">
+        <div class="cta-badge"><i class="fas fa-bolt"></i> Start prospecting now</div>
+        <h2 class="cta-large-title">Ready to find your<br/>next local clients?</h2>
+        <p class="cta-large-sub">Launch your first search in less than 30 seconds. No signup, no credit card.</p>
+        <div class="cta-large-buttons">
+          <a href="map.html" class="btn-primary btn-xl">
+            <i class="fas fa-rocket"></i> Launch ProspectMap
+          </a>
+          <a href="#features" class="btn-outline-light">Learn more</a>
+        </div>
+        <div class="cta-trust">
+          <span><i class="fas fa-check-circle"></i> No credit card required</span>
+          <span><i class="fab fa-github"></i> Open source</span>
+          <span><i class="fas fa-gem"></i> 100% free</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:10px">
+          <div class="nav-logo-icon">◈</div>
+          <span class="nav-logo-text"><span>Prospect</span><strong>Map</strong></span>
+        </div>
+        <p>Free local prospecting tool.<br/>OpenStreetMap data · Open Source.</p>
+      </div>
+      <div class="footer-links-group">
+        <div class="flg">
+          <strong>Tool</strong>
+          <a href="map.html">Launch search</a>
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+        </div>
+        <div class="flg">
+          <strong>Company</strong>
+          <a href="#about">About</a>
+          <a href="legal.html">Policy</a>
+          <a href="mailto:contact@prospectmap.io">Contact</a>
+        </div>
+        <div class="flg">
+          <strong>Data sources</strong>
+          <a href="https://www.openstreetmap.org" target="_blank">OpenStreetMap</a>
+          <a href="https://overpass-api.de" target="_blank">Overpass API</a>
+          <a href="https://nominatim.org" target="_blank">Nominatim</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ProspectMap — All rights reserved</span>
+      <span>Data © <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap contributors</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

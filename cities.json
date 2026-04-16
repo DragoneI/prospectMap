@@ -1,0 +1,1280 @@
+{
+  "France": {
+    "Paris": {
+      "rayon": 3000,
+      "admin_level": "9",
+      "subdivisions": [
+        "Paris 1er", "Paris 2e", "Paris 3e", "Paris 4e", "Paris 5e",
+        "Paris 6e", "Paris 7e", "Paris 8e", "Paris 9e", "Paris 10e",
+        "Paris 11e", "Paris 12e", "Paris 13e", "Paris 14e", "Paris 15e",
+        "Paris 16e", "Paris 17e", "Paris 18e", "Paris 19e", "Paris 20e"
+      ]
+    },
+    "Paris Banlieue": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Boulogne-Billancourt", "Nanterre", "Neuilly-sur-Seine", "Levallois-Perret",
+        "Saint-Denis", "Montreuil", "Aubervilliers", "Pantin",
+        "Créteil", "Ivry-sur-Seine", "Vitry-sur-Seine", "Vincennes",
+        "Cergy", "Argenteuil", "Sarcelles",
+        "Versailles", "Saint-Germain-en-Laye", "Montigny-le-Bretonneux"
+      ]
+    },
+    "Lyon": {
+      "rayon": 4000,
+      "admin_level": "9",
+      "subdivisions": [
+        "Lyon 1er", "Lyon 2e", "Lyon 3e", "Lyon 4e", "Lyon 5e",
+        "Lyon 6e", "Lyon 7e", "Lyon 8e", "Lyon 9e",
+        "Villeurbanne", "Caluire-et-Cuire", "Vénissieux", "Bron", "Vaulx-en-Velin"
+      ]
+    },
+    "Marseille": {
+      "rayon": 4000,
+      "admin_level": "9",
+      "subdivisions": [
+        "Marseille 1er", "Marseille 2e", "Marseille 3e", "Marseille 4e",
+        "Marseille 5e", "Marseille 6e", "Marseille 7e", "Marseille 8e",
+        "Marseille 9e", "Marseille 10e", "Marseille 11e", "Marseille 12e",
+        "Marseille 13e", "Marseille 14e", "Marseille 15e", "Marseille 16e"
+      ]
+    },
+    "Toulouse": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Toulouse Centre - Capitole", "Toulouse Saint-Cyprien",
+        "Toulouse Compans-Caffarelli", "Toulouse Matabiau",
+        "Toulouse Saint-Michel", "Toulouse Rangueil", "Toulouse Mirail",
+        "Toulouse Minimes", "Toulouse Sept Deniers", "Toulouse Empalot",
+        "Toulouse Jolimont", "Blagnac", "Colomiers", "Tournefeuille"
+      ]
+    },
+    "Nice": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Nice Centre - Masséna", "Nice Vieux Nice", "Nice Port - Riquier",
+        "Nice Libération", "Nice Gambetta", "Nice Cimiez",
+        "Nice Californie", "Nice Fabron", "Nice Magnan",
+        "Nice Lérins", "Nice Saint-Isidore",
+        "Cagnes-sur-Mer", "Saint-Laurent-du-Var"
+      ]
+    },
+    "Nantes": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Nantes Centre - Graslin", "Nantes Bouffay", "Nantes Malakoff",
+        "Nantes Saint-Donatien", "Nantes Doulon", "Nantes Bottière",
+        "Nantes Chantenay", "Nantes Sainte-Anne", "Nantes Saint-Félix",
+        "Nantes Bellevue", "Nantes Zola",
+        "Rezé", "Saint-Herblain", "Orvault"
+      ]
+    },
+    "Strasbourg": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Strasbourg Centre - Gare", "Strasbourg Krutenau", "Strasbourg Esplanade",
+        "Strasbourg Orangerie", "Strasbourg Robertsau", "Strasbourg Meinau",
+        "Strasbourg Hautepierre", "Strasbourg Cronenbourg", "Strasbourg Neuhof",
+        "Strasbourg Neudorf",
+        "Schiltigheim", "Illkirch-Graffenstaden", "Lingolsheim"
+      ]
+    },
+    "Montpellier": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Montpellier Centre - Écusson", "Montpellier Antigone",
+        "Montpellier Port-Marianne", "Montpellier Boutonnet",
+        "Montpellier Beaux-Arts", "Montpellier Celleneuve",
+        "Montpellier Mosson", "Montpellier Pas du Loup",
+        "Montpellier Aiguelongue", "Montpellier Richter",
+        "Castelnau-le-Lez", "Lattes", "Saint-Jean-de-Védas"
+      ]
+    },
+    "Bordeaux": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Bordeaux Centre - Pey-Berland", "Bordeaux Saint-Pierre",
+        "Bordeaux Saint-Seurin", "Bordeaux Saint-Augustin",
+        "Bordeaux Nansouty", "Bordeaux Caudéran", "Bordeaux Bacalan",
+        "Bordeaux Bastide", "Bordeaux Grand-Parc",
+        "Mérignac", "Pessac", "Talence", "Villenave-d'Ornon"
+      ]
+    },
+    "Lille": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Lille Centre - Grand-Place", "Lille Vieux Lille", "Lille Saint-Maurice",
+        "Lille Moulins", "Lille Fives", "Lille Hellemmes", "Lille Lomme",
+        "Lille Vauban",
+        "Roubaix", "Tourcoing", "Villeneuve-d'Ascq", "Wattrelos"
+      ]
+    },
+    "Rennes": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Rennes Centre - Sainte-Anne", "Rennes République", "Rennes Thabor",
+        "Rennes Bourg-l'Évêque", "Rennes Maurepas", "Rennes Jeanne-d'Arc",
+        "Rennes Patton", "Rennes Cleunay", "Rennes La Courrouze",
+        "Rennes Bréquigny", "Rennes Villejean", "Rennes Beauregard",
+        "Cesson-Sévigné", "Saint-Jacques-de-la-Lande"
+      ]
+    },
+    "Reims": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Reims Centre - Cathédrale", "Reims Saint-Remi", "Reims Clairmarais",
+        "Reims Wilson", "Reims Europe", "Reims Croix-Rouge",
+        "Reims Orgeval", "Reims Châtillons", "Reims Murigny", "Reims Épinettes",
+        "Tinqueux", "Bétheny", "Cormontreuil"
+      ]
+    },
+    "Toulon": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Toulon Centre - Liberté", "Toulon Mourillon", "Toulon Pont du Las",
+        "Toulon Sainte-Musse", "Toulon Valbourdin", "Toulon Beaulieu",
+        "Toulon Rode", "Toulon Cépet",
+        "La Seyne-sur-Mer", "Six-Fours-les-Plages", "La Garde"
+      ]
+    },
+    "Grenoble": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Grenoble Centre - Victor Hugo", "Grenoble Île Verte",
+        "Grenoble Championnet", "Grenoble Saint-Laurent", "Grenoble Saint-Bruno",
+        "Grenoble Mistral", "Grenoble Teisseire", "Grenoble Alpexpo",
+        "Grenoble Capuche",
+        "Saint-Martin-d'Hères", "Échirolles", "Fontaine", "Seyssinet-Pariset"
+      ]
+    },
+    "Dijon": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Dijon Centre - Darcy", "Dijon Parc de la Colombière",
+        "Dijon Maladière", "Dijon Montchapet", "Dijon Toison d'Or",
+        "Dijon Fontaine-d'Ouche", "Dijon Chenôve", "Dijon Saint-Apollinaire",
+        "Dijon Talant", "Dijon Longvic",
+        "Quetigny", "Chevigny-Saint-Sauveur"
+      ]
+    },
+    "Angers": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Angers Centre - Foch", "Angers Doutre", "Angers Saint-Serge",
+        "Angers Belle-Beille", "Angers Monplaisir", "Angers Roseraie",
+        "Angers Justices", "Angers Lac de Maine", "Angers Saint-Jacques",
+        "Trélazé", "Avrillé", "Les Ponts-de-Cé"
+      ]
+    },
+    "Nîmes": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Nîmes Centre - Maison Carrée", "Nîmes Carémeau", "Nîmes Mas d'Agon",
+        "Nîmes Chemin Bas", "Nîmes Costières", "Nîmes Pissevin",
+        "Nîmes Valdegour", "Nîmes Grézan", "Nîmes Le Parnasse",
+        "Nîmes Montaury", "Nîmes Camargue",
+        "Caissargues", "Bouillargues"
+      ]
+    },
+    "Villeurbanne": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Villeurbanne Centre - Grandclément", "Villeurbanne Gratte-Ciel",
+        "Villeurbanne Cusset", "Villeurbanne Charpennes", "Villeurbanne Saint-Jean",
+        "Villeurbanne Bel-Air", "Villeurbanne Buers",
+        "Villeurbanne La Soie", "Villeurbanne Carré de Soie",
+        "Villeurbanne Maisons-Neuves"
+      ]
+    },
+    "Le Mans": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Le Mans Centre - Jacobins", "Le Mans Préfecture", "Le Mans Saint-Martin",
+        "Le Mans Pontlieue", "Le Mans Sablons", "Le Mans Bellevue",
+        "Le Mans La Chapelle", "Le Mans Gazonfier", "Le Mans Oasis",
+        "Le Mans Ronceray", "Le Mans Saint-Georges",
+        "Allonnes", "Mulsanne"
+      ]
+    },
+    "Clermont-Ferrand": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Clermont-Ferrand Centre - Jaude", "Clermont-Ferrand Montferrand",
+        "Clermont-Ferrand Chamalières", "Clermont-Ferrand Royat",
+        "Clermont-Ferrand Saint-Jacques", "Clermont-Ferrand La Gauthière",
+        "Clermont-Ferrand Croix-de-Neyrat", "Clermont-Ferrand Les Vergnes",
+        "Clermont-Ferrand Saint-Alyre", "Clermont-Ferrand Fontaine du Bac",
+        "Aubière", "Beaumont", "Cournon-d'Auvergne"
+      ]
+    }
+  },
+  "Maroc": {
+    "Casablanca": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Casablanca Centre - Maarif", "Casablanca Gauthier", "Casablanca Racine",
+        "Casablanca Palmier", "Casablanca Anfa", "Casablanca Roches Noires",
+        "Casablanca Ain Sebaa", "Casablanca Hay Mohammadi", "Casablanca Ben M'sik",
+        "Casablanca Sidi Bernoussi", "Casablanca Hay Hassani",
+        "Casablanca Moulay Rachid", "Casablanca Sidi Othmane",
+        "Casablanca Derb Sultan", "Casablanca Lissasfa",
+        "Casablanca Californie", "Casablanca Beausejour", "Casablanca Bourgogne"
+      ]
+    },
+    "Rabat": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Rabat Centre - Agdal", "Rabat Hay Riad", "Rabat Souissi",
+        "Rabat Hassan", "Rabat Medina", "Rabat Oudayas",
+        "Rabat Orangers", "Rabat Yacoub El Mansour", "Rabat Akkari",
+        "Rabat Takaddoum", "Rabat Touarga", "Rabat Bab El Had",
+        "Salé Tabriquet", "Salé Bouknadel", "Salé Bab Lamrissa",
+        "Témara El Koudia", "Témara Centre", "Témara Harhoura"
+      ]
+    },
+    "Marrakech": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Marrakech Médina", "Marrakech Gueliz", "Marrakech Hivernage",
+        "Marrakech Sidi Youssef", "Marrakech Daoudiate", "Marrakech Majorelle",
+        "Marrakech Bab Doukkala", "Marrakech Menara", "Marrakech Arset El Bilk",
+        "Marrakech Massira", "Marrakech Safia", "Marrakech Targa",
+        "Marrakech Annakhil", "Marrakech El Hattabi",
+        "Marrakech Ziraoui", "Marrakech Bouskri"
+      ]
+    },
+    "Fès": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Fès Médina - Fès El Bali", "Fès Jdid - Nouvelle Ville",
+        "Fès Ville Nouvelle", "Fès Saiss", "Fès Moulay Yacoub",
+        "Fès Agdal", "Fès Batha", "Fès Boujloud",
+        "Fès El Kacem", "Fès Atlas", "Fès Lalla Asmaa"
+      ]
+    },
+    "Tanger": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Tanger Centre - Ville Nouvelle", "Tanger Malabata", "Tanger Ibn Batouta",
+        "Tanger Marchan", "Tanger Charf", "Tanger Marshan",
+        "Tanger Boukhalef", "Tanger Beni Makada", "Tanger Gzenaya",
+        "Tanger Chemin des Dunes", "Tanger Jebel Kbir", "Tanger Ziaten"
+      ]
+    },
+    "Meknès": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Meknès Medina", "Meknès Ville Nouvelle", "Meknès Hamria",
+        "Meknès Al Bassatine", "Meknès Toulal", "Meknès Sidi Baba",
+        "Meknès El Mejjati", "Meknès Bour", "Meknès Lahboul"
+      ]
+    },
+    "Oujda": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Oujda Centre - Ville Nouvelle", "Oujda Medina", "Oujda El-Feth",
+        "Oujda Al Qods", "Oujda Sidi Ziane", "Oujda Hay Al Matar",
+        "Oujda Le Carrefour", "Oujda Al Karama"
+      ]
+    },
+    "Agadir": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Agadir Centre - Talborjt", "Agadir Founty", "Agadir Dakhla",
+        "Agadir Ihchach", "Agadir Nouveau Talborjt", "Agadir Secteur Touristique",
+        "Agadir Anza", "Agadir Bensergao", "Agadir Hay Mohammadi", "Agadir Taddart"
+      ]
+    }
+  },
+  "Belgique": {
+    "Bruxelles": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Bruxelles Centre - Pentagone", "Bruxelles Quartier Royal",
+        "Bruxelles Européen", "Bruxelles Léopold", "Bruxelles Liberté",
+        "Schaerbeek", "Molenbeek-Saint-Jean", "Ixelles", "Uccle",
+        "Forest", "Anderlecht", "Saint-Gilles", "Etterbeek",
+        "Woluwe-Saint-Lambert", "Woluwe-Saint-Pierre", "Auderghem",
+        "Evere", "Ganshoren", "Jette", "Berchem-Sainte-Agathe",
+        "Saint-Josse-ten-Noode"
+      ]
+    },
+    "Anvers": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Anvers Centre - Historique", "Anvers Sud - Het Zuid",
+        "Anvers Est - Borgerhout", "Anvers Nord",
+        "Anvers Berchem", "Anvers Deurne", "Anvers Merksem",
+        "Anvers Hoboken", "Anvers Wilrijk", "Anvers Ekeren"
+      ]
+    },
+    "Gand": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Gand Centre - Historique", "Gand Saint-Pierre", "Gand Rabot",
+        "Gand Ledeberg", "Gand Gentbrugge", "Gand Mariakerke",
+        "Gand Drongen", "Gand Wondelgem", "Gand Oostakker"
+      ]
+    },
+    "Liège": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Liège Centre - Carré", "Liège Outremeuse", "Liège Guillemins",
+        "Liège Saint-Léonard", "Liège Sainte-Walburge", "Liège Bressoux",
+        "Liège Droixhe", "Liège Herstal", "Liège Sclessin", "Liège Coronmeuse"
+      ]
+    },
+    "Bruges": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Bruges Centre - Historique", "Bruges Sainte-Croix", "Bruges Saint-André",
+        "Bruges Saint-Pierre", "Bruges Saint-Gilles", "Bruges Assebroek",
+        "Bruges Sint-Jozef"
+      ]
+    },
+    "Namur": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Namur Centre - Ville Basse", "Namur Ville Haute", "Namur Jambes",
+        "Namur Saint-Servais", "Namur Beez", "Namur Bomel", "Namur Salzinnes"
+      ]
+    },
+    "Louvain": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Louvain Centre - Grand-Place", "Louvain Kessel-Lo",
+        "Louvain Heverlee", "Louvain Wilsele", "Louvain Louvain-la-Neuve"
+      ]
+    },
+    "Mons": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Mons Centre - Grand-Place", "Mons Cuesmes", "Mons Jemappes",
+        "Mons Hyon", "Mons Nimy", "Mons Obourg"
+      ]
+    },
+    "Charleroi": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Charleroi Centre - Ville Basse", "Charleroi Ville Haute",
+        "Charleroi Marchienne-au-Pont", "Charleroi Monceau-sur-Sambre",
+        "Charleroi Gilly", "Charleroi Lodelinsart", "Charleroi Jumet"
+      ]
+    },
+    "Ostende": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Ostende Centre", "Ostende Mariakerke", "Ostende Raversijde",
+        "Ostende Stene", "Ostende Zandvoorde"
+      ]
+    }
+  },
+  "Suisse": {
+    "Genève": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Genève Centre - Rive Gauche", "Genève Rive Droite", "Genève Plainpalais",
+        "Genève Eaux-Vives", "Genève Petit-Saconnex", "Genève Servette",
+        "Genève Saint-Jean", "Genève Champel",
+        "Carouge", "Lancy", "Vernier", "Meyrin"
+      ]
+    },
+    "Zurich": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Zurich Centre - Altstadt", "Zurich Enge", "Zurich Wollishofen",
+        "Zurich Leimbach", "Zurich Wiedikon", "Zurich Aussersihl",
+        "Zurich Wipkingen", "Zurich Oberstrass", "Zurich Fluntern",
+        "Zurich Hottingen"
+      ]
+    },
+    "Bâle": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Bâle Centre - Altstadt", "Bâle Grossbasel", "Bâle Kleinbasel",
+        "Bâle Saint-Alban", "Bâle Gundeldingen", "Bâle Birsfelden"
+      ]
+    },
+    "Lausanne": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Lausanne Centre - Flon", "Lausanne Ouchy", "Lausanne Montbenon",
+        "Lausanne Pully", "Lausanne Renens", "Lausanne La Sallaz"
+      ]
+    },
+    "Berne": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Berne Centre - Vieille Ville", "Berne Länggasse", "Berne Breitenrain",
+        "Berne Mattenhof", "Berne Kirchenfeld", "Berne Bümpliz"
+      ]
+    },
+    "Lucerne": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Lucerne Centre - Altstadt", "Lucerne Tribschen",
+        "Lucerne Wesemlin", "Lucerne Littau"
+      ]
+    },
+    "Winterthour": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Winterthour Centre", "Winterthour Stadt", "Winterthour Wülflingen"
+      ]
+    },
+    "Saint-Gall": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Saint-Gall Centre", "Saint-Gall Rotmonten", "Saint-Gall Winkeln"
+      ]
+    }
+  },
+  "Canada": {
+    "Montréal": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Montréal Centre-ville - Ville-Marie", "Montréal Plateau-Mont-Royal",
+        "Montréal Rosemont", "Montréal Sud-Ouest", "Montréal Villeray",
+        "Montréal Ahuntsic", "Montréal Mercier", "Montréal Rivière-des-Prairies",
+        "Montréal Anjou", "Montréal Lachine", "Montréal LaSalle",
+        "Montréal Outremont", "Montréal Côte-des-Neiges",
+        "Montréal Notre-Dame-de-Grâce",
+        "Longueuil", "Laval", "Brossard", "Saint-Laurent"
+      ]
+    },
+    "Toronto": {
+      "rayon": 12000,
+      "subdivisions": [
+        "Toronto Centre - Downtown", "Toronto Old Toronto", "Toronto East York",
+        "Toronto North York", "Toronto Scarborough", "Toronto Etobicoke",
+        "Toronto York", "Toronto Mississauga", "Toronto Brampton", "Toronto Markham"
+      ]
+    },
+    "Vancouver": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Vancouver Centre - Downtown", "Vancouver West End", "Vancouver Kitsilano",
+        "Vancouver Mount Pleasant", "Vancouver Grandview", "Vancouver Hastings",
+        "Vancouver Burnaby", "Vancouver Richmond", "Vancouver Surrey"
+      ]
+    },
+    "Ottawa": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Ottawa Centre - Parliament", "Ottawa ByWard Market", "Ottawa Glebe",
+        "Ottawa Sandy Hill", "Ottawa Westboro", "Ottawa Kanata",
+        "Ottawa Gatineau", "Ottawa Orleans"
+      ]
+    },
+    "Calgary": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Calgary Centre", "Calgary North", "Calgary South",
+        "Calgary East", "Calgary West"
+      ]
+    },
+    "Québec": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Québec Centre - Vieux-Québec", "Québec Limoilou",
+        "Québec Sainte-Foy", "Québec Sillery", "Québec Beauport", "Québec Lévis"
+      ]
+    },
+    "Edmonton": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Edmonton Centre", "Edmonton North", "Edmonton South"
+      ]
+    },
+    "Winnipeg": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Winnipeg Centre", "Winnipeg North", "Winnipeg South"
+      ]
+    },
+    "Halifax": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Halifax Centre", "Halifax North", "Halifax South"
+      ]
+    }
+  },
+  "Algérie": {
+    "Alger": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Alger Centre", "Alger Sidi M'Hamed", "Alger Hydra", "Alger El Biar",
+        "Alger Ben Aknoun", "Alger Bab El Oued", "Alger Casbah",
+        "Alger Kouba", "Alger Bir Mourad Raïs"
+      ]
+    },
+    "Oran": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Oran Centre - Ville Nouvelle", "Oran Sidi El Houari",
+        "Oran El Hamri", "Oran Gambetta", "Oran M'dina Jdida"
+      ]
+    },
+    "Constantine": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Constantine Centre", "Constantine El Khroub", "Constantine Ain Smara"
+      ]
+    },
+    "Annaba": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Annaba Centre", "Annaba El Bouni", "Annaba Sidi Achour"
+      ]
+    },
+    "Blida": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Blida Centre", "Blida Ben Boulaid", "Blida Ouled Yaïch"
+      ]
+    },
+    "Batna": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Batna Centre", "Batna El Madher", "Batna T'kout"
+      ]
+    },
+    "Tlemcen": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Tlemcen Centre", "Tlemcen Mansourah", "Tlemcen Chetouane"
+      ]
+    },
+    "Sétif": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Sétif Centre", "Sétif El Eulma", "Sétif Ain Arnat"
+      ]
+    },
+    "Sidi Bel Abbès": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Sidi Bel Abbès Centre", "Sidi Bel Abbès Telagh"
+      ]
+    },
+    "Biskra": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Biskra Centre", "Biskra Sidi Okba", "Biskra Tolga"
+      ]
+    }
+  },
+  "Tunisie": {
+    "Tunis": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Tunis Centre - Ville Nouvelle", "Tunis Médina", "Tunis El Menzah",
+        "Tunis Mutuelleville", "Tunis La Marsa", "Tunis Carthage",
+        "Tunis Le Bardo", "Tunis Ariana", "Tunis Ben Arous"
+      ]
+    },
+    "Sfax": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Sfax Centre - Ville Nouvelle", "Sfax Médina",
+        "Sfax Sakiet Ezzit", "Sfax Thyna"
+      ]
+    },
+    "Sousse": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Sousse Centre", "Sousse Médina",
+        "Sousse Port El Kantaoui", "Sousse Hammam Sousse"
+      ]
+    },
+    "Gabès": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Gabès Centre", "Gabès Menzel", "Gabès Chenini"
+      ]
+    },
+    "Kairouan": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Kairouan Centre", "Kairouan Médina"
+      ]
+    },
+    "Bizerte": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Bizerte Centre", "Bizerte Zarzouna"
+      ]
+    },
+    "Nabeul": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Nabeul Centre", "Nabeul Hammamet"
+      ]
+    },
+    "Monastir": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Monastir Centre", "Monastir Skanes"
+      ]
+    },
+    "Gafsa": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Gafsa Centre", "Gafsa El Ksar"
+      ]
+    }
+  },
+  "Sénégal": {
+    "Dakar": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Dakar Plateau", "Dakar Mermoz", "Dakar Fann", "Dakar Ouakam",
+        "Dakar Yoff", "Dakar Almadies", "Dakar Grand Dakar", "Dakar Sicap",
+        "Dakar Parcelles Assainies", "Pikine", "Guédiawaye", "Rufisque"
+      ]
+    },
+    "Touba": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Touba Centre", "Touba Darou Khoudoss"
+      ]
+    },
+    "Thiès": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Thiès Centre", "Thiès Tivaouane"
+      ]
+    },
+    "Kaolack": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Kaolack Centre", "Kaolack Nioro"
+      ]
+    },
+    "Saint-Louis": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Saint-Louis Centre", "Saint-Louis Langue de Barbarie"
+      ]
+    },
+    "Ziguinchor": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Ziguinchor Centre", "Ziguinchor Bignona"
+      ]
+    },
+    "Diourbel": {
+      "rayon": 3000,
+      "subdivisions": [
+        "Diourbel Centre"
+      ]
+    }
+  },
+  "Côte d'Ivoire": {
+    "Abidjan": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Abidjan Plateau", "Abidjan Cocody", "Abidjan Marcory",
+        "Abidjan Treichville", "Abidjan Yopougon", "Abidjan Koumassi",
+        "Abidjan Port-Bouët", "Abidjan Adjamé", "Abidjan Attécoubé",
+        "Abidjan Bingerville", "Abidjan Anyama", "Abidjan Songon"
+      ]
+    },
+    "Bouaké": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Bouaké Centre", "Bouaké Broukro", "Bouaké Belleville"
+      ]
+    },
+    "Daloa": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Daloa Centre"
+      ]
+    },
+    "Yamoussoukro": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Yamoussoukro Centre", "Yamoussoukro Le Plateau"
+      ]
+    },
+    "Korhogo": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Korhogo Centre"
+      ]
+    },
+    "San-Pédro": {
+      "rayon": 4000,
+      "subdivisions": [
+        "San-Pédro Centre"
+      ]
+    }
+  },
+  "Espagne": {
+    "Madrid": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Madrid Centre - Sol", "Madrid Salamanca", "Madrid Chamberí",
+        "Madrid Tetuán", "Madrid Chamartín", "Madrid Fuencarral",
+        "Madrid Moncloa", "Madrid Latina", "Madrid Carabanchel",
+        "Madrid Usera", "Madrid Puente de Vallecas", "Madrid Moratalaz",
+        "Madrid Ciudad Lineal", "Madrid Hortaleza",
+        "Madrid Villaverde", "Madrid Villa de Vallecas"
+      ]
+    },
+    "Barcelone": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Barcelone Centre - Ciutat Vella", "Barcelone Eixample",
+        "Barcelone Gràcia", "Barcelone Horta-Guinardó", "Barcelone Les Corts",
+        "Barcelone Nou Barris", "Barcelone Sant Andreu", "Barcelone Sant Martí",
+        "Barcelone Sants-Montjuïc", "Barcelone Sarrià-Sant Gervasi"
+      ]
+    },
+    "Valence": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Valence Centre - Ciutat Vella", "Valence Eixample",
+        "Valence Extramurs", "Valence La Saïdia",
+        "Valence Benimaclet", "Valence Patraix"
+      ]
+    },
+    "Séville": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Séville Centre - Casco Antiguo", "Séville Triana",
+        "Séville Los Remedios", "Séville Nervión", "Séville Macarena"
+      ]
+    },
+    "Saragosse": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Saragosse Centre - Casco Histórico", "Saragosse Delicias",
+        "Saragosse Universidad"
+      ]
+    },
+    "Málaga": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Málaga Centre - Centro Histórico", "Málaga Este", "Málaga Oeste"
+      ]
+    },
+    "Bilbao": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Bilbao Centre - Casco Viejo", "Bilbao Abando", "Bilbao Deusto"
+      ]
+    },
+    "Alicante": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Alicante Centre", "Alicante Playa", "Alicante Norte"
+      ]
+    },
+    "Cordoue": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Cordoue Centre", "Cordoue Juderia", "Cordoue Levante"
+      ]
+    }
+  },
+  "Italie": {
+    "Rome": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Rome Centre - Centro Storico", "Rome Trastevere", "Rome Monti",
+        "Rome Prati", "Rome Testaccio", "Rome Nomentano", "Rome Tiburtino",
+        "Rome San Giovanni", "Rome Appio", "Rome Gianicolense",
+        "Rome Aurelio", "Rome Parioli"
+      ]
+    },
+    "Milan": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Milan Centre - Duomo", "Milan Brera", "Milan Navigli",
+        "Milan Porta Venezia", "Milan Città Studi", "Milan Loreto",
+        "Milan Isola", "Milan San Siro", "Milan Bicocca"
+      ]
+    },
+    "Naples": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Naples Centre - Centro Storico", "Naples Chiaia",
+        "Naples Posillipo", "Naples Vomero", "Naples Arenella"
+      ]
+    },
+    "Turin": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Turin Centre - Centro", "Turin San Salvario",
+        "Turin Crocetta", "Turin Aurora"
+      ]
+    },
+    "Palerme": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Palerme Centre - Centro Storico", "Palerme Politeama", "Palerme Libertà"
+      ]
+    },
+    "Gênes": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Gênes Centre - Centro Storico", "Gênes Porto Antico", "Gênes Nervi"
+      ]
+    },
+    "Bologne": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Bologne Centre - Centro Storico", "Bologne Santo Stefano",
+        "Bologne Saragozza"
+      ]
+    },
+    "Florence": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Florence Centre - Duomo", "Florence San Lorenzo", "Florence Santa Croce",
+        "Florence San Frediano", "Florence Campo di Marte"
+      ]
+    },
+    "Catane": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Catane Centre - Centro Storico", "Catane Ognina", "Catane Barriera"
+      ]
+    }
+  },
+  "Allemagne": {
+    "Berlin": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Berlin Mitte", "Berlin Friedrichshain-Kreuzberg", "Berlin Pankow",
+        "Berlin Charlottenburg-Wilmersdorf", "Berlin Spandau",
+        "Berlin Steglitz-Zehlendorf", "Berlin Tempelhof-Schöneberg",
+        "Berlin Neukölln", "Berlin Treptow-Köpenick",
+        "Berlin Marzahn-Hellersdorf", "Berlin Lichtenberg", "Berlin Reinickendorf"
+      ]
+    },
+    "Hambourg": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Hambourg Centre - Altstadt", "Hambourg HafenCity", "Hambourg St. Pauli",
+        "Hambourg Altona", "Hambourg Eimsbüttel", "Hambourg Nord",
+        "Hambourg Wandsbek", "Hambourg Bergedorf", "Hambourg Harburg"
+      ]
+    },
+    "Munich": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Munich Centre - Altstadt", "Munich Schwabing", "Munich Maxvorstadt",
+        "Munich Isarvorstadt", "Munich Sendling", "Munich Haidhausen",
+        "Munich Bogenhausen", "Munich Berg am Laim"
+      ]
+    },
+    "Cologne": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Cologne Centre - Altstadt", "Cologne Neustadt", "Cologne Lindenthal",
+        "Cologne Ehrenfeld", "Cologne Mülheim", "Cologne Kalk"
+      ]
+    },
+    "Francfort": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Francfort Centre - Innenstadt", "Francfort Sachsenhausen",
+        "Francfort Nordend", "Francfort Westend", "Francfort Bornheim"
+      ]
+    },
+    "Stuttgart": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Stuttgart Centre - Mitte", "Stuttgart Bad Cannstatt",
+        "Stuttgart Vaihingen", "Stuttgart Zuffenhausen"
+      ]
+    },
+    "Düsseldorf": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Düsseldorf Centre - Altstadt", "Düsseldorf Oberkassel",
+        "Düsseldorf Bilk", "Düsseldorf Friedrichstadt"
+      ]
+    },
+    "Leipzig": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Leipzig Centre - Zentrum", "Leipzig Südvorstadt",
+        "Leipzig Plagwitz", "Leipzig Connewitz"
+      ]
+    },
+    "Dresde": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Dresde Centre - Altstadt", "Dresde Neustadt",
+        "Dresde Plauen", "Dresde Prohlis"
+      ]
+    }
+  },
+  "Portugal": {
+    "Lisbonne": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Lisbonne Centre - Baixa", "Lisbonne Chiado", "Lisbonne Alfama",
+        "Lisbonne Bairro Alto", "Lisbonne Belém", "Lisbonne Parque das Nações",
+        "Lisbonne Alvalade", "Lisbonne Areeiro", "Lisbonne Benfica"
+      ]
+    },
+    "Porto": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Porto Centre - Baixa", "Porto Ribeira", "Porto Foz",
+        "Porto Boavista", "Porto Cedofeita", "Porto Vila Nova de Gaia"
+      ]
+    },
+    "Braga": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Braga Centre", "Braga São Victor", "Braga São José"
+      ]
+    },
+    "Coimbra": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Coimbra Centre", "Coimbra Santa Clara", "Coimbra Vale das Flores"
+      ]
+    },
+    "Faro": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Faro Centre", "Faro Ria Formosa", "Faro Montenegro"
+      ]
+    },
+    "Setúbal": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Setúbal Centre", "Setúbal Troia", "Setúbal São Sebastião"
+      ]
+    },
+    "Funchal": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Funchal Centre", "Funchal São Martinho", "Funchal Monte"
+      ]
+    }
+  },
+  "Royaume-Uni": {
+    "Londres": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Londres Westminster", "Londres Camden", "Londres Islington",
+        "Londres Kensington", "Londres Chelsea", "Londres Southwark",
+        "Londres Lambeth", "Londres Tower Hamlets", "Londres Hackney",
+        "Londres Hammersmith"
+      ]
+    },
+    "Manchester": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Manchester Centre", "Manchester Salford", "Manchester Trafford"
+      ]
+    },
+    "Birmingham": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Birmingham Centre", "Birmingham Edgbaston", "Birmingham Sutton"
+      ]
+    },
+    "Glasgow": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Glasgow Centre", "Glasgow West End", "Glasgow South Side"
+      ]
+    },
+    "Leeds": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Leeds Centre", "Leeds Headingley", "Leeds Chapel Allerton"
+      ]
+    },
+    "Liverpool": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Liverpool Centre", "Liverpool Baltic Triangle", "Liverpool Georgian Quarter"
+      ]
+    },
+    "Sheffield": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Sheffield Centre", "Sheffield Ecclesall", "Sheffield Hillsborough"
+      ]
+    },
+    "Bristol": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Bristol Centre", "Bristol Clifton", "Bristol Redland"
+      ]
+    }
+  },
+  "Émirats Arabes Unis": {
+    "Dubaï": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Dubaï Deira", "Dubaï Bur Dubai", "Dubaï Downtown",
+        "Dubaï Marina", "Dubaï JBR", "Dubaï Palm Jumeirah",
+        "Dubaï Business Bay", "Dubaï DIFC", "Dubaï JLT",
+        "Dubaï Al Barsha", "Dubaï Motor City", "Dubaï Dubai South"
+      ]
+    },
+    "Abu Dhabi": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Abu Dhabi Centre - Corniche", "Abu Dhabi Al Reem Island",
+        "Abu Dhabi Yas Island", "Abu Dhabi Saadiyat Island",
+        "Abu Dhabi Al Maryah", "Abu Dhabi Khalifa City"
+      ]
+    },
+    "Sharjah": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Sharjah Centre", "Sharjah Al Qasimia", "Sharjah Al Majaz"
+      ]
+    },
+    "Ajman": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Ajman Centre", "Ajman Al Jurf"
+      ]
+    },
+    "Ras Al Khaimah": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Ras Al Khaimah Centre", "Ras Al Khaimah Al Marjan"
+      ]
+    }
+  },
+  "Arabie Saoudite": {
+    "Riyad": {
+      "rayon": 12000,
+      "subdivisions": [
+        "Riyad Centre - Al Olaya", "Riyad Al Malaz", "Riyad Al Murabba",
+        "Riyad Diplomatic Quarter", "Riyad Al Sulimaniyah",
+        "Riyad Al Nassim", "Riyad Al Rawdah"
+      ]
+    },
+    "Djeddah": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Djeddah Al Balad - Médina Historique", "Djeddah Al Hamra",
+        "Djeddah Al Rawdah", "Djeddah Al Zahra", "Djeddah Al Shati",
+        "Djeddah Obhur", "Djeddah Al Faisaliyah"
+      ]
+    },
+    "La Mecque": {
+      "rayon": 8000,
+      "subdivisions": [
+        "La Mecque Al Haram", "La Mecque Aziziyah",
+        "La Mecque Mina", "La Mecque Ajyad"
+      ]
+    },
+    "Médine": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Médine Al Haram", "Médine Al Anbar", "Médine Quba"
+      ]
+    },
+    "Dammam": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Dammam Centre", "Dammam Al Faisaliyah", "Dammam Al Anoud"
+      ]
+    },
+    "Khobar": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Khobar Centre", "Khobar Al Corniche", "Khobar Al Thuqbah"
+      ]
+    }
+  },
+  "États-Unis": {
+    "New York": {
+      "rayon": 15000,
+      "subdivisions": [
+        "Manhattan", "Brooklyn", "Queens", "Bronx", "Staten Island"
+      ]
+    },
+    "Los Angeles": {
+      "rayon": 15000,
+      "subdivisions": [
+        "Downtown LA", "Hollywood", "Santa Monica", "Beverly Hills",
+        "Venice Beach", "San Fernando Valley", "South LA", "Westside"
+      ]
+    },
+    "Chicago": {
+      "rayon": 12000,
+      "subdivisions": [
+        "The Loop", "Near North Side", "Lincoln Park", "Lakeview", "West Loop"
+      ]
+    },
+    "Houston": {
+      "rayon": 12000,
+      "subdivisions": [
+        "Downtown Houston", "Uptown", "Midtown", "Heights"
+      ]
+    },
+    "Miami": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Downtown Miami", "South Beach", "Coral Gables", "Brickell"
+      ]
+    },
+    "Dallas": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Downtown Dallas", "Uptown", "Deep Ellum"
+      ]
+    },
+    "Phoenix": {
+      "rayon": 12000,
+      "subdivisions": [
+        "Downtown Phoenix", "North Phoenix", "South Phoenix"
+      ]
+    },
+    "San Diego": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Downtown San Diego", "Gaslamp Quarter", "La Jolla"
+      ]
+    },
+    "San José": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Downtown San José", "North San José", "South San José"
+      ]
+    },
+    "Austin": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Downtown Austin", "South Congress", "Zilker"
+      ]
+    }
+  },
+  "Mexique": {
+    "Mexico": {
+      "rayon": 12000,
+      "subdivisions": [
+        "Mexico Centro - Zócalo", "Mexico Condesa", "Mexico Roma",
+        "Mexico Polanco", "Mexico Coyoacán", "Mexico San Ángel",
+        "Mexico Santa Fe", "Mexico Xochimilco"
+      ]
+    },
+    "Guadalajara": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Guadalajara Centre", "Guadalajara Zapopan"
+      ]
+    },
+    "Monterrey": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Monterrey Centre", "Monterrey San Pedro"
+      ]
+    },
+    "Puebla": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Puebla Centre", "Puebla Angelópolis"
+      ]
+    },
+    "Tijuana": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Tijuana Centre", "Tijuana Zona Río"
+      ]
+    },
+    "León": {
+      "rayon": 6000,
+      "subdivisions": [
+        "León Centre"
+      ]
+    }
+  },
+  "Brésil": {
+    "São Paulo": {
+      "rayon": 12000,
+      "subdivisions": [
+        "São Paulo Centro", "São Paulo Jardins", "São Paulo Paulista",
+        "São Paulo Vila Mariana", "São Paulo Moema",
+        "São Paulo Pinheiros", "São Paulo Itaim Bibi"
+      ]
+    },
+    "Rio de Janeiro": {
+      "rayon": 10000,
+      "subdivisions": [
+        "Rio Centro - Lapa", "Rio Copacabana", "Rio Ipanema",
+        "Rio Leblon", "Rio Botafogo", "Rio Barra da Tijuca"
+      ]
+    },
+    "Brasília": {
+      "rayon": 8000,
+      "subdivisions": [
+        "Brasília Plano Piloto", "Brasília Asa Sul", "Brasília Asa Norte"
+      ]
+    },
+    "Salvador": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Salvador Centro Histórico", "Salvador Barra", "Salvador Rio Vermelho"
+      ]
+    },
+    "Fortaleza": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Fortaleza Centre", "Fortaleza Meireles"
+      ]
+    },
+    "Belo Horizonte": {
+      "rayon": 7000,
+      "subdivisions": [
+        "Belo Horizonte Centre", "Belo Horizonte Savassi"
+      ]
+    }
+  },
+  "Pays-Bas": {
+    "Amsterdam": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Amsterdam Centre - Centrum", "Amsterdam Jordaan", "Amsterdam De Pijp",
+        "Amsterdam Oud-West", "Amsterdam Oost", "Amsterdam Noord", "Amsterdam Zuid"
+      ]
+    },
+    "Rotterdam": {
+      "rayon": 6000,
+      "subdivisions": [
+        "Rotterdam Centre", "Rotterdam Kop van Zuid", "Rotterdam Delfshaven"
+      ]
+    },
+    "La Haye": {
+      "rayon": 5000,
+      "subdivisions": [
+        "La Haye Centre", "La Haye Scheveningen"
+      ]
+    },
+    "Utrecht": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Utrecht Centre", "Utrecht Oost"
+      ]
+    },
+    "Eindhoven": {
+      "rayon": 5000,
+      "subdivisions": [
+        "Eindhoven Centre", "Eindhoven Strijp"
+      ]
+    },
+    "Tilbourg": {
+      "rayon": 4000,
+      "subdivisions": [
+        "Tilbourg Centre"
+      ]
+    }
+  }
+}

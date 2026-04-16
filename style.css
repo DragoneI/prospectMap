@@ -1,0 +1,46 @@
+/* ════════════════════════════════════════════════════════════
+   ProspectMap — style.css (Design System commun)
+   Plus Jakarta Sans · Bleu profond · Mobile-first
+   ════════════════════════════════════════════════════════════ */
+:root {
+  --bg:        #f0f4fb;
+  --bg2:       #ffffff;
+  --bg3:       #e8eef8;
+  --border:    #dce5f5;
+  --border2:   #bdd0ee;
+  --text:      #0f1c35;
+  --muted:     #5e738a;
+  --accent:    #1450a3;
+  --accent-lt: #e8f0fe;
+  --accent-glow:#3d7ef8;
+  --hot:       #dc2626;
+  --warm:      #d97706;
+  --cold:      #2563eb;
+  --r:         16px;
+  --rs:        10px;
+  --font:     'Plus Jakarta Sans', sans-serif;
+}
+*,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { 
+  font-family: var(--font); 
+  background: var(--bg); 
+  color: var(--text); 
+  min-height: 100vh; 
+  overflow-x: hidden; 
+}
+a { text-decoration: none; }
+button { 
+  cursor: pointer; 
+  border: none; 
+  font-family: var(--font); 
+  background: transparent;
+}
+
+/* Styles pour la page map.html */
+.map-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}

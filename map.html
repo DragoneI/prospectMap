@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ProspectMap — Prospecting Tool</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="map.css"/>
+</head>
+<body class="map-page">
+
+<!-- ── Topbar ── -->
+<header class="map-topbar">
+  <a href="index.html" class="topbar-logo">
+    <div class="tl-icon">◈</div>
+    <span><span>Prospect</span><strong>Map</strong></span>
+  </a>
+  <div class="topbar-center" id="topbarStatus">
+    <span class="ts-dot"></span> Ready to prospect
+  </div>
+  <div class="topbar-menu" onclick="togglePanel()">
+    <i class="fas fa-bars"></i>
+    <span>Menu</span>
+  </div>
+</header>
+
+<!-- ── Layout principal ── -->
+<div class="map-layout">
+
+  <!-- ═══ PANNEAU GAUCHE : Configuration ═══ -->
+  <aside class="config-panel" id="configPanel">
+    <div class="cp-scroll">
+
+      <!-- Mobile header -->
+      <div class="cp-mobile-header">
+        <h2>Configuration</h2>
+        <button class="cp-close" onclick="togglePanel()"><i class="fas fa-times"></i></button>
+      </div>
+
+      <!-- ─ BLOC 1 : Your seller profile ─ -->
+      <div class="cp-block">
+        <div class="cp-block-header">
+          <i class="fas fa-user-tie cp-block-icon"></i>
+          <div>
+            <div class="cp-block-title">Your profile</div>
+            <div class="cp-block-sub">What you offer</div>
+          </div>
+        </div>
+
+        <div class="field-wrap">
+          <label class="field-lbl">Your activity / service</label>
+          <select id="monService" class="field-ctrl" onchange="onServiceChange()">
+            <option value="">— Choose your profession —</option>
+            <optgroup label="Web & Digital">
+              <option value="web">Website creation</option>
+              <option value="seo">SEO optimization</option>
+              <option value="social">Community management</option>
+              <option value="ads">Online advertising (Google Ads, Meta)</option>
+              <option value="design">Graphic design / logo</option>
+              <option value="video">Video / photo production</option>
+            </optgroup>
+            <optgroup label="Business & Consulting">
+              <option value="compta">Accounting / management</option>
+              <option value="juridique">Legal advice</option>
+              <option value="rh">Human resources</option>
+              <option value="formation">Training / coaching</option>
+              <option value="marketing">Marketing strategy</option>
+            </optgroup>
+            <optgroup label="Technical services">
+              <option value="informatique">IT / maintenance</option>
+              <option value="securite">Security / video surveillance</option>
+              <option value="energie">Solar / renewable energy</option>
+              <option value="climatisation">Air conditioning / heating</option>
+              <option value="nettoyage">Cleaning / maintenance</option>
+            </optgroup>
+            <optgroup label="Physical products">
+              <option value="fournitures">Office supplies</option>
+              <option value="alimentaire">B2B food products</option>
+              <option value="equipement">Professional equipment</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="field-wrap" id="pitchWrap" style="display:none">
+          <label class="field-lbl">Custom prospecting message</label>
+          <textarea id="pitchMsg" class="field-ctrl" rows="3" placeholder="Will be used for WhatsApp…"></textarea>
+        </div>
+      </div>
+
+      <!-- ─ BLOC 2 : Location ─ -->
+      <div class="cp-block">
+        <div class="cp-block-header">
+          <i class="fas fa-map-marker-alt cp-block-icon"></i>
+          <div>
+            <div class="cp-block-title">Location</div>
+            <div class="cp-block-sub">25 km automatic radius</div>
+          </div>
+        </div>
+
+        <div class="geo-tabs-wrap">
+          <button class="geo-tab active" data-mode="dropdown" onclick="switchGeoMode('dropdown',this)"><i class="fas fa-globe"></i> Country / City</button>
+          <button class="geo-tab" data-mode="free" onclick="switchGeoMode('free',this)"><i class="fas fa-pen"></i> Free input</button>
+        </div>
+
+        <div id="modeDropdown" class="geo-mode">
+          <div class="field-wrap">
+            <label class="field-lbl">Country</label>
+            <select id="paysSelect" class="field-ctrl" onchange="chargerVilles()">
+              <option value="">— Select —</option>
+            </select>
+          </div>
+          <div class="field-wrap" id="villeWrap" style="opacity:.4;pointer-events:none">
+            <label class="field-lbl">City / Department</label>
+            <select id="villeSelect" class="field-ctrl" onchange="onVilleChange()">
+              <option value="">— Choose —</option>
+            </select>
+          </div>
+          <div class="field-wrap" id="subdivisionWrap" style="display:none">
+            <label class="field-lbl"><i class="fas fa-map-pin"></i> Sub-area</label>
+            <select id="subdivisionSelect" class="field-ctrl">
+              <option value="">— Entire city —</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="modeFree" class="geo-mode hidden">
+          <div class="field-wrap">
+            <label class="field-lbl">City or address</label>
+            <input type="text" id="villeLibre" class="field-ctrl" placeholder="e.g., Agadir, Lyon, Dubai…"/>
+          </div>
+        </div>
+
+        <div class="radius-display">
+          <i class="fas fa-satellite-dish rd-icon"></i>
+          <span>Search radius: <strong>25 km</strong></span>
+        </div>
+      </div>
+
+      <!-- ─ BLOC 3 : Target sector ─ -->
+      <div class="cp-block">
+        <div class="cp-block-header">
+          <i class="fas fa-bullseye cp-block-icon"></i>
+          <div>
+            <div class="cp-block-title">Target sector</div>
+            <div class="cp-block-sub">What type of business to look for?</div>
+          </div>
+        </div>
+
+        <div id="suggestedTargets" class="suggested-targets"></div>
+
+        <div class="field-wrap autocomplete-wrap">
+          <label class="field-lbl"><i class="fas fa-search"></i> Search a sector</label>
+          <input type="text" id="activiteSearch" class="field-ctrl" placeholder="restaurant, hairdresser, garage…" autocomplete="off"/>
+          <ul id="activiteListeItems" class="autocomplete-list" style="display:none"></ul>
+        </div>
+
+        <div class="chips-label field-lbl">Or choose a category</div>
+        <div class="chips-scroll" id="chipsContainer"></div>
+      </div>
+
+      <!-- ─ BLOC 4 : Scoring criteria ─ -->
+      <div class="cp-block">
+        <div class="cp-block-header">
+          <i class="fas fa-sliders-h cp-block-icon"></i>
+          <div>
+            <div class="cp-block-title">Scoring criteria</div>
+            <div class="cp-block-sub">Customize priorities</div>
+          </div>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle-label">
+            <input type="checkbox" id="optSansSite" checked/>
+            <span class="toggle-switch"></span>
+            Priority: no website <em>(+50 pts)</em>
+          </label>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle-label">
+            <input type="checkbox" id="optNoteBasse" checked/>
+            <span class="toggle-switch"></span>
+            Priority: rating &lt; 4 <i class="fas fa-star"></i> <em>(+30 pts)</em>
+          </label>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle-label">
+            <input type="checkbox" id="optPeuAvis" checked/>
+            <span class="toggle-switch"></span>
+            Priority: few reviews <em>(+20 pts)</em>
+          </label>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle-label">
+            <input type="checkbox" id="optSansTel"/>
+            <span class="toggle-switch"></span>
+            Priority: no phone <em>(+15 pts)</em>
+          </label>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <button class="cp-launch-btn" onclick="lancerRecherche()">
+        <i class="fas fa-bolt"></i> Launch prospecting
+      </button>
+    </div>
+  </aside>
+
+  <!-- ═══ RIGHT ZONE: Map + Results ═══ -->
+  <main class="map-main">
+
+    <div class="map-welcome" id="mapWelcome">
+      <i class="fas fa-map-marked-alt mw-icon"></i>
+      <h2>Configure your search</h2>
+      <p>Fill in your profile, your city and the target sector,<br/>then launch prospecting.</p>
+    </div>
+
+    <div class="map-loader hidden" id="loader">
+      <div class="ml-spinner"></div>
+      <p class="ml-text">Analyzing…</p>
+      <p class="ml-sub">Querying OpenStreetMap within a 25 km radius</p>
+    </div>
+
+    <div id="map" class="map-zone hidden"></div>
+
+    <div class="map-stats-bar hidden" id="statsBar">
+      <div class="msb-pill" id="sc-total">—</div>
+      <div class="msb-pill hot"  id="sc-hot">—</div>
+      <div class="msb-pill warm" id="sc-warm">—</div>
+      <div class="msb-pill cold" id="sc-cold">—</div>
+      <div class="msb-spacer"></div>
+      <div class="msb-meta" id="searchMeta"></div>
+    </div>
+
+    <div class="result-filters hidden" id="resultFilters">
+      <button class="rf-btn active" onclick="appliquerFiltre(this,'tous')">All</button>
+      <button class="rf-btn" onclick="appliquerFiltre(this,'chaud')"><i class="fas fa-fire"></i> Hot</button>
+      <button class="rf-btn" onclick="appliquerFiltre(this,'sans-site')"><i class="fas fa-globe"></i> No website</button>
+      <button class="rf-btn" onclick="appliquerFiltre(this,'avec-contact')"><i class="fas fa-phone"></i> With contact</button>
+      <button class="rf-btn" onclick="appliquerFiltre(this,'reseaux')"><i class="fas fa-share-alt"></i> Social media</button>
+      <button class="rf-btn" onclick="appliquerFiltre(this,'email')"><i class="fas fa-envelope"></i> With email</button>
+    </div>
+
+    <div class="results-area hidden" id="resultsArea">
+      <div class="card-grid" id="cardGrid"></div>
+      <div class="empty-results hidden" id="emptyResults">
+        <p><i class="fas fa-frown"></i> No prospects for this filter.</p>
+        <button onclick="appliquerFiltre(document.querySelector('.rf-btn'),'tous')" class="empty-reset">Show all</button>
+      </div>
+    </div>
+
+    <div id="bottomSpinner" class="bottom-spinner hidden">
+      <div class="spinner-container">
+        <div class="spinner-ring"></div>
+        <div class="spinner-text">Searching...</div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="map.js"></script>
+</body>
+</html>
